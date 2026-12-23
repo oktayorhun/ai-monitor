@@ -1,0 +1,37 @@
+# Local runtime state, user preferences, and private skill overrides (never commit)
+.ai-monitor/
+.ai-izleme/
+state_*.json
+durum_*.json
+last_active.json
+son_aktif.json
+settings.json
+settings.local.json
+ayarlar.json
+local_descriptions.json
+yerel_aciklamalar.json
+skill_hashes.json
+hooks.json
+.ipc_token
+.registered_hooks.json
+.launcher_hashes.json
+.installation.json
+.lock_*
+*.bak
+*.bak-*
+*.tmp
+*.jsonl
+*.log
+*.sqlite*
+*.db
+*.db-*
+.env
+.env.*
+
+# Python, test, and OS artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.DS_Store
+Thumbs.db
